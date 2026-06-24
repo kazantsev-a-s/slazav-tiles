@@ -2,7 +2,7 @@
 
 ## Неофициальная сборка карт для загрузки в навигационные программы телефонов и планшетов
 
-Карты соответствуют исходникам лета 2025 года.
+Карты соответствуют исходникам лета 2026 года.
 
 Формат sqlitedb предназначен для программы OSMAnd.
 Для большинства других программ нужно использовать стандартный формат mbtiles.
@@ -11,21 +11,21 @@
 
 Файлы с суффиксом hq (повышенной чёткости) содержат в себе плитки с диапазоном параметра Z от 1 до 15, без суффикса -- с диапазоном от 1 до 14.
 
-[Карты mbtiles повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-light-hq.mbtiles)
+[Карты mbtiles повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-light-hq.mbtiles)
 
-[Карты sqlitedb повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-light-hq.sqlitedb)
+[Карты sqlitedb повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-light-hq.sqlitedb)
 
-[Карты mbtiles](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-light.mbtiles)
+[Карты mbtiles](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-light.mbtiles)
 
-[Карты sqlitedb](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-light.sqlitedb)
+[Карты sqlitedb](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-light.sqlitedb)
 
-[Ночные карты mbtiles повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-dark-hq.mbtiles)
+[Ночные карты mbtiles повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-dark-hq.mbtiles)
 
-[Ночные карты sqlitedb повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-dark-hq.sqlitedb)
+[Ночные карты sqlitedb повышенной чёткости](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-dark-hq.sqlitedb)
 
-[Ночные карты mbtiles](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-dark.mbtiles)
+[Ночные карты mbtiles](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-dark.mbtiles)
 
-[Ночные карты sqlitedb](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2025.06/slazav-dark.sqlitedb)
+[Ночные карты sqlitedb](https://github.com/kazantsev-a-s/slazav-tiles/releases/download/2026.06/slazav-dark.sqlitedb)
 
 Предыдущие неофициальные сборки [тут.](https://github.com/kazantsev-a-s/slazav-tiles/releases)
 
@@ -37,7 +37,7 @@
 
 Скачайте репозиторий [карт Подмосковья.](https://github.com/slazav/map_podm)
 
-Соберите исходники mapsoft2, скопируйте программы ms2render и ms2nom в одну из папок, куда указывает переменная среды PATH. Скопируйте из mapsoft2 файлы render.cfg и types.cfg, а также папку pics в папку репозитория map_podm.
+Соберите исходники mapsoft2, скопируйте программы ms2render и ms2nom в одну из папок, куда указывает переменная среды PATH. Скопируйте из mapsoft2 файлы render.cfg и types.cfg, а также папки pics и render в папку репозитория map_podm.
 
 Для создания файлов формата SQLiteDB и MBTiles используйте скрипт [make_tiles_db](https://github.com/kazantsev-a-s/slazav-tiles/raw/master/make_tiles_db), который надо скачать и поместить в папку репозитория map_podm.
 В самом пакете mapsoft2 есть свои скрипты для сборки плиток, а make_tiles_db это альтернативная реализация с рядом доработок.
